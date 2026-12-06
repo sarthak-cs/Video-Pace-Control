@@ -38,7 +38,8 @@ The extension will be available here after publication:
 -->
 ### Install manually
 
-1. Download or clone this repository.
+1. Download or clone this repository. Download the latest ZIP from the
+   [Releases](https://github.com/sarthak-cs/Video-Pace-Control/releases) page.
 2. Extract the project folder if it was downloaded as a ZIP.
 3. Open `chrome://extensions/` in Google Chrome (your-browser://extensions/ depending on your browser).
 4. Enable **Developer mode**.
