@@ -1,0 +1,45 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="14.5 76.378 277 185.122"
+     width="300"
+     height="300">
+
+  <defs>
+    <linearGradient id="limeSpeed"
+                    x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D9F99D"/>
+      <stop offset="100%" stop-color="#B7F34A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Speed lines -->
+  <g fill="url(#limeSpeed)">
+    <rect x="45" y="123" width="59" height="20" rx="10" stroke="#343B44"/>
+    <rect x="15" y="156" width="89" height="20" rx="10" stroke="#343B44"/>
+    <rect x="45" y="190" width="59" height="20" rx="10" stroke="#343B44"/>
+  </g>
+
+  <!-- Play button -->
+  <path
+    d="M118 96
+       Q118 68 143 81
+       L252 144
+       Q274 157 252 171
+       L143 238
+       Q118 252 118 225 Z"
+    fill="#F8F7FC" stroke="#343B44" stroke-width="2"
+  />
+
+  <!-- 2x speed badge -->
+  <circle cx="240" cy="210" r="51"
+          fill="url(#limeSpeed)" stroke="#343B44" stroke-width="2"/>
+  
+
+  <text x="242" y="227"
+        font-family="Arial, sans-serif"
+        font-size="48"
+        font-weight="700"
+        text-anchor="middle"
+        fill="#11151B">2x</text>
+
+</svg>

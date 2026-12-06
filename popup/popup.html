@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Pace Control</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="brand">
+                <img src="../assets/logo.svg" alt="Video Pace Control logo" class="brand-logo">
+
+                <div class="brand-info">
+                    <h1>Video Pace Control</h1>
+                    <span>VIDEO SPEED CONTROLLER</span>
+                </div>
+            </div>
+
+            <div class="status">
+                <span class="status-dot" id="statusIndicator"></span>
+                <span id="statusText">Checking...</span>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="top-section">
+
+                <div class="speed-display">
+                    <span class="section-label">CURRENT SPEED</span>
+
+                    <div class="speed-value">
+                        <span id="currentSpeed">1.00</span>
+                        <span class="multiplier">X</span>
+                    </div>
+
+                    <span class="video-info" id="videoInfo">
+                        Detecting videos...
+                    </span>
+                </div>
+
+                <div class="presets-section">
+                    <span class="section-label">QUICK PRESETS</span>
+
+                    <div class="preset-grid">
+                        <button data-speed="1">1x</button>
+                        <button data-speed="1.5">1.5x</button>
+                        <button data-speed="2">2x</button>
+                        <button data-speed="3">3x</button>
+                        <button data-speed="4">4x</button>
+                        <button data-speed="5">5x</button>
+                        <button data-speed="8">8x</button>
+                        <button data-speed="16">16x</button>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="custom-section">
+
+                <div class="section-heading">
+                    <span class="section-label">CUSTOM SPEED</span>
+                    <input type="number" id="speedInput" min="0.1" max="16" step="0.05" value="1.00">
+                </div>
+
+                <input type="range" id="speedSlider" min="0.1" max="16" step="0.05" value="1">
+
+                <div class="slider-labels">
+                    <span>0.1x</span>
+                    <span>8x</span>
+                    <span>16x</span>
+                </div>
+
+            </section>
+
+            <section class="video-time-section">
+                <div class="info-row">
+
+                    <!-- Remaining time -->
+                        <div class="time-card">
+                            <span class="section-label">TIME REMAINING</span>
+                            <span id="remainingTime" class="time-value">--:--</span>
+                        </div>
+
+                    <!-- Floating overlay toggle -->
+                    <section class="overlay-setting">
+                        <div class="overlay-setting-info">
+                            <span class="section-label">FLOATING OVERLAY</span>
+                            <span id="overlayStatus">Enabled</span>
+                        </div>
+
+                        <button id="overlayToggle" class="toggle-btn active" type="button"
+                            aria-label="Toggle floating overlay" aria-pressed="true">
+                            <span class="toggle-thumb"></span>
+                        </button>
+                    </section>
+
+                </div>
+
+                <section class="controls">
+
+                    <div class="step-controls">
+                        <button id="decreaseBtn" title="Decrease speed">-</button>
+                        <select id="stepSelect" title="Adjustment increment">
+                            <option value="0.05">0.05x</option>
+                            <option value="0.1">0.1x</option>
+                            <option value="0.25" selected>0.25x</option>
+                            <option value="0.5">0.5x</option>
+                        </select>
+                        <button id="increaseBtn" title="Increase speed">+</button>
+                    </div>
+
+                    <button id="applyBtn" class="apply-btn">
+                        Apply
+                    </button>
+
+                    <button id="resetBtn" class="reset-btn">
+                        Reset
+                    </button>
+
+                </section>
+
+                <div class="pref-row">
+                    <span class="pref-info" id="prefInfo">Tab: none · Site: none</span>
+                    <button id="clearTabBtn" class="reset-btn" type="button" disabled
+                        title="Stop using the speed chosen in this tab">Clear tab</button>
+                    <button id="saveSiteBtn" class="reset-btn" type="button"
+                        title="Use the current speed for new videos on this website">Save for site</button>
+                    <button id="clearSiteBtn" class="reset-btn" type="button" hidden
+                        title="Forget the saved speed for this website">Remove site</button>
+                </div>
+
+                <div class="footer">
+                    <span>Video Pace Control</span>
+                    <span>MADE BY <a href="https://github.com/sarthak-cs" target="_blank"
+                            rel="noopener noreferrer">SARTHAK
+                            TYAGI</a></span>
+                    <span>HTML5 VIDEO CONTROL</span>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
