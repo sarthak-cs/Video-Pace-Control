@@ -1,11 +1,10 @@
 # Video Pace Control
 
-A lightweight Web browser extension that gives you control over HTML5 video playback speed across websites or nearly every browser (tested on Chrome, Brave, Firefox and Edge).
+A lightweight Web browser extension that gives you control over HTML5 video playback speed across websites or nearly every browser (tested on Chrome, Brave and Edge).
 
 Adjust playback speed directly from the extension popup or use keyboard shortcuts. An optional floating overlay provides quick access to speed controls while watching a video.
 
-## Screenshots
-[![Watch Video Pace Control Demo](assets/SS1x.png)](assets/SR.mp4)
+## Demo
 
 [Watch the full demo](assets/SR.mp4)
 
