@@ -40,7 +40,7 @@ The extension will be available here after publication:
 
 1. Download or clone this repository.
 2. Extract the project folder if it was downloaded as a ZIP.
-3. Open `chrome://extensions/` in Google Chrome (<your-browser>://extensions/ depending on your browser).
+3. Open `chrome://extensions/` in Google Chrome (your-browser://extensions/ depending on your browser).
 4. Enable **Developer mode**.
 5. Select **Load unpacked**.
 6. Choose the project folder containing `manifest.json`.
@@ -59,7 +59,7 @@ Video Pace Control provides shortcuts for:
 
 Shortcuts can be viewed or changed from Chrome's extension shortcut settings:
 
-`chrome://extensions/shortcuts` (<your-browser>://extensions/shortcuts depending on your browser)
+`chrome://extensions/shortcuts` (your-browser://extensions/shortcuts depending on your browser)
 
 Website keyboard shortcuts may conflict with extension shortcuts. You can customize them if needed.
 
