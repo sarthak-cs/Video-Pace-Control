@@ -6,12 +6,13 @@ Adjust playback speed directly from the extension popup or use keyboard shortcut
 
 ## Demo
 
-[Watch the full demo](assets/SR.mp4)
-
 ![Extension popup at 1x speed](assets/SS1x.png)
 ![Extension popup at 2x speed](assets/SS2x.png)
 ![Floating overlay](assets/SSOL.png)
 
+![Watch the full demo](assets/SR.mp4)
+
+![LinkedIn post](https://lnkd.in/p/grUBpZcf)
 
 
 ## Features
