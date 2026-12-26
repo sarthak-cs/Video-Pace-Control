@@ -28,15 +28,14 @@ Adjust playback speed directly from the extension popup or use keyboard shortcut
 
 ## Installation
 
-<!-- 
+
 
 ### Install from the Chrome Web Store
 
 The extension will be available here after publication:
 
-[Chrome Web Store - Video Pace Control](#)
+[Chrome Web Store - Video Pace Control](https://chromewebstore.google.com/detail/hlkjnpjmencpgnhopkgkfedfimkdijjp?utm_source=item-share-cb)
 
--->
 ### Install manually
 
 1. Download or clone this repository. Download the latest ZIP from the
